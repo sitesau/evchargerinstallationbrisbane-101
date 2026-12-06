@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1105,
+  "structure": "umbrella",
+  "slug": "evchargerinstallationbrisbane-101",
+  "project": "ev-charger-installation-brisbane-cost-guide-f05789a0e45087fd753",
+  "parent_t1_ref": "evchargerinstallationbrisbane-150",
+  "node_role": "feeder",
+  "money_target": "evchargerinstallationbrisbane.au",
+  "primary_kw": "ev charger installation brisbane cost guide",
+  "intended_url": "https://aumedia.neocities.org/ev-charger-installation-brisbane-cost-guide-f05789a0e45087fd753/",
+  "tier": "T2",
+  "writeback_nonce": "2541a9e6ebd5bce8",
+  "links": [
+    {
+      "target_url": "http://ev-charger-installation-brisbane-f52007a41a6ae54b1a1e38bd8d73d5.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "Ev Charger Installation Brisbane: Home Installation Planning",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
